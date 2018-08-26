@@ -11,7 +11,7 @@
 ***
 ## Task 1 : 
 
-According to Task - 1, we need to create the inde.html page which must contain  paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements. 
+According to Task - 1, we need to create the index.html page which must contain  paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements. 
 
 ![Task 1](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/ICP_1/Documentation/task-1.PNG)
 
