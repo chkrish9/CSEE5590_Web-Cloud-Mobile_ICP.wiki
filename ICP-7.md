@@ -74,9 +74,15 @@ After adjusting the node, we need to update the link. To update the link we will
 
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/ICP_7/documentation/7.drag-code-1.PNG "")
 
+I added dragListener to the node. In dragListener, I added on dragstart, drag and dragend listener. In dragstart, we are checking the dragging node is root or not if the node is root then we are returning. if not root then we are setting the dragStarted to true after that we are taking the nodes of the current node. 
+
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/ICP_7/documentation/7.drag-code-2.PNG "")
 
+In on drag method, I checked the node is root or not. If it is root then we will return. Else we will check the dragStarted or not. If started then we will assign this to domNode and then we will call the initiateDrag method. In the initiateDrag method, I created a ghost circle which will be a temporary circle for dragging. If the current node has links then I removed all the links. After the I tracked the mouse movements and update those movements by calling pan method. In the pan method, I will update the node position for every 50 milliseconds. After that, I will call the tempory updateTempConnector() method. In this method, I created a tempory link and add this to ghost circle.  
+
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/ICP_7/documentation/7.drag-code-3.PNG "")
+
+In the dragend method, I checked the selected node is true or not. If the selected node is true, then I took the index of the dragging Node from its previous parent. If the index is greater than -1, then I remove the node from its previous parent. Then we are checking the selectedNode children is not undefined and push the dragging node to selectedNode children. After this, I will call the endDrag method. In the endDrag method, I make the selected node to null and then I make ghost circle to the normal node and bind the mouse events. After that, I called the updateTempConnector(), this time it will remove the tempory links of the ghost circle. Then if the draggingNode is not null I called update method to reload the svg. 
 
 ## Conclusion:
 
