@@ -47,6 +47,10 @@ Created five activities. one main activity which contains four buttons Display c
 
 https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/tree/master/Mobile/ICP_4
 
+## Video link:
+
+https://youtu.be/Vz7_UDt1gdo
+
 ## Screenshots :
 
 **1. Home Page:**
