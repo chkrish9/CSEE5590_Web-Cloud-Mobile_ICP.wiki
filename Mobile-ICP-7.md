@@ -20,11 +20,11 @@ We created an android application and display the calendar and its events.
  
 ## Modules : 
 
-1.Home page.
+1.Homepage.
 
-2. Calendar display.
+2.Calendar display.
 
-3. Display events.
+3.Display events.
 
 ## Source code : 
 
@@ -36,10 +36,17 @@ https://drive.google.com/drive/folders/1bGx-L6AyM_6EoTqoSpLi3yNXluw3IdZK?usp=sha
 
 ## Screenshots :
 
-**1. Home Page:**
+**1.Home Page:**
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/Mobile/ICP_5/Documentation/1.SQ_Home.jpeg "")
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/Mobile/ICP_7/documentation/Home.png "")
 
+**2.Calendar display.**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/Mobile/ICP_7/documentation/Calendar.png "")
+
+**3.Display events.**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_ICP/blob/master/Mobile/ICP_7/documentation/Events.png "")
 
 ***
 
